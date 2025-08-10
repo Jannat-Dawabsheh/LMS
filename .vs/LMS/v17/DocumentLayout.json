@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|c:\\users\\janna\\source\\repos\\backend\\lms\\lms\\models\\abstractperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|solutionrelative:lms\\models\\abstractperson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|c:\\users\\janna\\source\\repos\\backend\\lms\\lms\\models\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|solutionrelative:lms\\models\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|c:\\users\\janna\\source\\repos\\backend\\lms\\lms\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|solutionrelative:lms\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|c:\\users\\janna\\source\\repos\\backend\\lms\\lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|solutionrelative:lms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|c:\\users\\janna\\source\\repos\\backend\\lms\\lms\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1481550-9D51-43B0-BC84-17D42561DBB1}|LMS\\LMS.csproj|solutionrelative:lms\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Member.cs",
+              "DocumentMoniker": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Models\\Member.cs",
+              "RelativeDocumentMoniker": "LMS\\Models\\Member.cs",
+              "ToolTip": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Models\\Member.cs",
+              "RelativeToolTip": "LMS\\Models\\Member.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:21:13.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Library.cs",
+              "DocumentMoniker": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Models\\Library.cs",
+              "RelativeDocumentMoniker": "LMS\\Models\\Library.cs",
+              "ToolTip": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Models\\Library.cs",
+              "RelativeToolTip": "LMS\\Models\\Library.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwBsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:10:23.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "LMS\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Models\\Book.cs",
+              "RelativeToolTip": "LMS\\Models\\Book.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBYAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:40:07.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AbstractPerson.cs",
+              "DocumentMoniker": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Models\\AbstractPerson.cs",
+              "RelativeDocumentMoniker": "LMS\\Models\\AbstractPerson.cs",
+              "ToolTip": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Models\\AbstractPerson.cs",
+              "RelativeToolTip": "LMS\\Models\\AbstractPerson.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:32:21.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Program.cs",
+              "RelativeDocumentMoniker": "LMS\\Program.cs",
+              "ToolTip": "C:\\Users\\janna\\source\\repos\\backend\\LMS\\LMS\\Program.cs",
+              "RelativeToolTip": "LMS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:24:31.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
